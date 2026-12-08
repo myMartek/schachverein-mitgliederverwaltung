@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Die App hat ein neues Zuhause: [github.com/myMartek/VereinPlus](https://github.com/myMartek/VereinPlus)**
+>
+> Sie heißt jetzt **Verein+**. Dieses Repository ist archiviert und wird nicht mehr gepflegt. Neue Versionen, die
+> [Anleitung im Wiki](https://github.com/myMartek/VereinPlus/wiki) und Fehlermeldungen gibt es nur noch dort.
+> Installierte Apps ab Version 2.7.1 holen ihre Updates von selbst aus dem neuen Repository.
+
 # Verein+
 
 **Verein+** (bis Version 2.7.0 „Schachverein Mitgliederverwaltung“) verwaltet die Mitglieder eines Schachvereins und hilft im
